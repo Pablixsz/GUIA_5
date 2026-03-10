@@ -1,0 +1,1619 @@
+/* RESET GENERAL */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* BODY */
+body{
+    background: linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+    color:white;
+    line-height:1.6;
+}
+
+/* TITULO PRINCIPAL */
+.Titulo{
+    text-align:center;
+    padding:30px;
+    font-size:28px;
+    letter-spacing:2px;
+}
+
+/* NAV */
+.Navegación{
+    display:flex;
+    justify-content:center;
+    margin-bottom:40px;
+}
+
+.Nav{
+    background:rgba(255,255,255,0.08);
+    backdrop-filter: blur(10px);
+    padding:15px 40px;
+    border-radius:40px;
+}
+
+.Lista{
+    display:flex;
+    gap:40px;
+    list-style:none;
+}
+
+.Lista li{
+    cursor:pointer;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.Lista li:hover{
+    color:#00eaff;
+    transform:scale(1.1);
+}
+
+/* CONTENIDO PRINCIPAL */
+.Contenido_Principal{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.Titulo_Informacion{
+    font-size:30px;
+}
+
+/* TEXTO INFORMACION */
+.Informacion{
+    max-width:900px;
+    margin:auto;
+    text-align:center;
+    padding:20px;
+    font-size:18px;
+}
+
+/* CARACTERISTICAS */
+.Caracteristicas_Estrucutras{
+    display:flex;
+    justify-content:center;
+    margin-top:40px;
+}
+
+.Contenedor_Caracteristicas{
+    background:rgba(255,255,255,0.08);
+    padding:30px;
+    border-radius:15px;
+    width:800px;
+}
+
+.Contenedor_Caracteristicas h2{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.Caracteristicas_De_Los_Datos{
+    list-style:none;
+}
+
+.Caracteristicas_De_Los_Datos li{
+    margin-bottom:15px;
+    padding:10px;
+    background:rgba(255,255,255,0.05);
+    border-radius:8px;
+}
+
+/* IMAGEN */
+.Imagen_Tipo_De_Datos{
+    display:flex;
+    justify-content:center;
+    margin:50px 0;
+}
+
+.Imagen_Tipo_De_Datos img{
+    width:70%;
+    border-radius:15px;
+    box-shadow:0px 10px 25px rgba(0,0,0,0.5);
+}
+
+/* TIPOS DE DATOS */
+.Tipos_De_Datos{
+    text-align:center;
+    padding:40px;
+}
+
+.EstrucutraDeDatos{
+    margin-bottom:40px;
+}
+
+/* CONTENEDOR DE TARJETAS */
+.TipoDato{
+    display:flex;
+    justify-content:center;
+    gap:40px;
+    flex-wrap:wrap;
+}
+
+/* TARJETAS */
+.Dato_Lineal,
+.Dato_No_Lineal{
+    background:rgba(255,255,255,0.08);
+    padding:25px;
+    border-radius:15px;
+    width:420px;
+    transition:0.4s;
+}
+
+.Dato_Lineal:hover,
+.Dato_No_Lineal:hover{
+    transform:translateY(-10px);
+    box-shadow:0px 10px 25px rgba(0,0,0,0.5);
+}
+
+/* LISTAS SIN NUMEROS */
+.ListaLneales,
+.ListaNoLineal{
+    list-style:none;
+    margin-top:20px;
+}
+
+/* LINKS */
+.ListaLneales li,
+.ListaNoLineal li{
+    margin:10px 0;
+}
+
+/* ESTILO DE LINKS */
+a{
+    text-decoration:none;
+    color:#00eaff;
+    font-weight:600;
+    position:relative;
+    transition:0.3s;
+}
+
+/* ANIMACION SUBRAYADO */
+a::after{
+    content:"";
+    position:absolute;
+    width:0%;
+    height:2px;
+    left:0;
+    bottom:-3px;
+    background:#00eaff;
+    transition:0.4s;
+}
+
+a:hover::after{
+    width:100%;
+}
+
+a:hover{
+    color:white;
+}
+
+/* FOOTER */
+footer{
+    margin-top:60px;
+    padding:20px;
+    text-align:center;
+    background:rgba(0,0,0,0.3);
+}
+
+.Final{
+    font-weight:400;
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+
+    .TipoDato{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .Dato_Lineal,
+    .Dato_No_Lineal{
+        width:100%;
+    }
+
+    .Imagen_Tipo_De_Datos img{
+        width:100%;
+    }
+
+    /* AHORA DESDE ESTA PARTE VAMOS A REALIZAR LOS DISEÑOS DE LAS DEMÁS PAGINAS DE NUESTRA PAGINA PRINCIPAL */
+
+   
+ /* DISEÑO DE LA PAGINA DE LOS ARRAYS*/
+
+
+
+ /* ---------- BODY ---------- */
+
+/* ---------- CONTENEDOR PRINCIPAL ---------- */
+
+.Contenedor_Informacion{
+width:900px;
+margin:auto;
+background:white;
+padding:60px;
+border-radius:12px;
+box-shadow:0 12px 35px rgba(0,0,0,0.1);
+}
+
+/* ---------- TITULO ---------- */
+
+.tituloArrays{
+font-size:40px;
+text-align:center;
+margin-bottom:25px;
+color:#0f172a;
+font-weight:700;
+}
+
+/* ---------- TEXTO PRINCIPAL ---------- */
+
+.Informacion{
+font-size:18px;
+line-height:1.8;
+color:#334155;
+margin-bottom:50px;
+text-align:center;
+}
+
+/* ---------- SECCION EJEMPLOS ---------- */
+
+.Ejemplo{
+background:#f8fafc;
+padding:40px;
+border-radius:10px;
+border:1px solid #e2e8f0;
+}
+
+/* ---------- TITULO EJEMPLOS ---------- */
+
+.ejemplosArrays{
+font-size:28px;
+text-align:center;
+margin-bottom:20px;
+color:#0f172a;
+}
+
+/* ---------- TEXTO EJEMPLO ---------- */
+
+.texto{
+font-size:17px;
+text-align:center;
+margin-bottom:25px;
+color:#475569;
+}
+
+/* ---------- LISTA DE LENGUAJES ---------- */
+
+.EjemplosEnCadaLenguaje{
+list-style:none;
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:20px;
+}
+
+/* ---------- TARJETAS DE CODIGO ---------- */
+
+.EjemplosEnCadaLenguaje li{
+background:#0f172a;
+color:#e2e8f0;
+padding:20px;
+border-radius:8px;
+font-family: "Courier New", monospace;
+font-size:15px;
+transition:0.3s;
+}
+
+/* ---------- HOVER ---------- */
+
+.EjemplosEnCadaLenguaje li:hover{
+transform:translateY(-5px);
+box-shadow:0 10px 20px rgba(0,0,0,0.15);
+}
+
+/* ---------- SECCION JUEGO ---------- */
+
+.Juego{
+width:900px;
+margin:auto;
+margin-top:40px;
+background:white;
+padding:40px;
+border-radius:12px;
+box-shadow:0 12px 30px rgba(0,0,0,0.1);
+text-align:center;
+}
+
+.Juego h2{
+font-size:24px;
+color:#0f172a;
+}
+
+ .array-box{
+
+width:70px;
+height:70px;
+border:2px solid #333;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+border-radius:10px;
+font-weight:bold;
+background:#f5f5f5;
+transition:0.3s;
+
+}
+
+.array-value{
+
+font-size:20px;
+
+}
+
+.array-index{
+
+font-size:12px;
+color:gray;
+
+}
+
+.searching{
+
+background:orange;
+
+}
+
+.found{
+
+background:#4CAF50;
+color:white;
+transform:scale(1.1);
+
+}
+
+#gameMessage{
+
+margin-top:20px;
+font-weight:bold;
+font-size:18px;
+
+}
+
+.visual-array{
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+}
+
+.array-box{
+    width: 70px;
+    height: 70px;
+    border: 2px solid #333;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    background: #f2f2f2;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.array-value{
+    font-size: 20px;
+}
+
+.array-index{
+    font-size: 12px;
+    color: gray;
+}
+
+.highlight{
+    background: #ffd54f;
+    transform: scale(1.1);
+}
+#scoreBoard{
+
+position:fixed;
+top:20px;
+right:20px;
+background:black;
+color:white;
+padding:10px 20px;
+border-radius:10px;
+
+}
+
+
+ /* DISEÑO DE LA PAGINA DE LINEDK LISTS*/
+
+/* ---------- BODY ---------- */
+
+/* ---------- CONTENEDOR ---------- */
+
+.contenedorLinked{
+max-width:950px;
+background:rgba(217, 9, 9, 0.06);
+padding:45px;
+border-radius:18px;
+box-shadow:0 15px 35px rgba(0,0,0,0.6);
+backdrop-filter:blur(8px);
+}
+
+/* ---------- TITULO ---------- */
+
+.Linkedtitulo{
+text-align:center;
+font-size:36px;
+margin-bottom:25px;
+color:#ff6ec7;
+letter-spacing:1px;
+}
+
+/* ---------- TEXTO ---------- */
+
+.InformacionLinked{
+font-size:18px;
+line-height:1.7;
+text-align:center;
+margin-bottom:35px;
+color:#e2dfff;
+}
+
+/* ---------- OPERACIONES ---------- */
+
+.tituloDatod{
+font-size:26px;
+text-align:center;
+margin-bottom:15px;
+color:#ffb3ff;
+}
+
+/* ---------- LISTA ---------- */
+
+.OperacionesComunes{
+list-style:none;
+margin-top:20px;
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:15px;
+}
+
+/* ---------- ITEMS ---------- */
+
+.OperacionesComunes li{
+background:rgba(172, 19, 19, 0.08);
+padding:15px;
+border-radius:10px;
+transition:0.3s;
+position:relative;
+padding-left:35px;
+}
+
+/* ICONO */
+
+.OperacionesComunes li::before{
+content:"◆";
+position:absolute;
+left:12px;
+color:#ff6ec7;
+}
+
+/* HOVER */
+
+.OperacionesComunes li:hover{
+background:rgba(255,110,199,0.2);
+transform:translateY(-5px);
+box-shadow:0 8px 20px rgba(0,0,0,0.4);
+}
+
+/* ---------- EJEMPLO ---------- */
+
+.ContenedorEjemmploLinked{
+margin-top:45px;
+}
+
+.TituloEjemplo{
+text-align:center;
+font-size:28px;
+margin-bottom:12px;
+color:#ff6ec7;
+}
+
+.EjemploLinkedPython{
+text-align:center;
+margin-bottom:20px;
+}
+
+/* ---------- CODIGO ---------- */
+
+.ContenedorEjemplo{
+background:#0f0f1a;
+padding:25px;
+border-radius:12px;
+border-left:5px solid #ff6ec7;
+box-shadow:0 10px 25px rgba(0,0,0,0.6);
+overflow:auto;
+}
+
+pre{
+font-family:Consolas, monospace;
+font-size:15px;
+line-height:1.6;
+color:#d4d4d4;
+}
+
+/* ---------- BOTON VOLVER ---------- */
+
+.BotonVolver{
+display:inline-block;
+margin-bottom:30px;
+padding:10px 20px;
+background:#ff6ec7;
+color:#000000;
+font-weight:bold;
+border-radius:8px;
+text-decoration:none;
+transition:0.3s;
+}
+
+.BotonVolver:hover{
+background:#ff3bb5;
+color:#ffffff;
+transform:scale(1.05);
+}
+
+.visual-list{
+display:flex;
+align-items:center;
+gap:10px;
+margin-top:20px;
+flex-wrap:wrap;
+}
+
+.node{
+width:60px;
+height:60px;
+background:#4CAF50;
+color:white;
+display:flex;
+align-items:center;
+justify-content:center;
+border-radius:8px;
+font-weight:bold;
+}
+
+.arrow{
+font-size:25px;
+}
+
+.searching{
+background:orange;
+}
+
+.found{
+background:red;
+}
+
+.traversing{
+background:#2196F3;
+}
+
+/*DISEÑO DE LA PAGINA DE STECKS*/
+
+/* ---------- RESET ---------- */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* ---------- BODY ---------- */
+
+body{
+background:linear-gradient(135deg,#0f172a,#1e293b);
+color:white;
+padding:40px;
+}
+
+/* ---------- TITULO ---------- */
+
+.ContenedorTitulo{
+text-align:center;
+margin-bottom:40px;
+}
+
+.ContenedorTitulo h1{
+font-size:42px;
+color:#38bdf8;
+letter-spacing:2px;
+}
+
+/* ---------- CONTENEDORES ---------- */
+
+.InformacionPilas,
+.Conceptos,
+.AplicacionesComunes,
+.JuegoPilas{
+max-width:1100px;
+margin:auto;
+margin-bottom:35px;
+background:#1e293b;
+padding:35px;
+border-radius:10px;
+box-shadow:0 10px 30px rgba(0,0,0,0.4);
+}
+
+/* ---------- TEXTO ---------- */
+
+.InformacionPilas p{
+font-size:18px;
+line-height:1.8;
+text-align:center;
+color:#e2e8f0;
+}
+
+/* ---------- TITULOS ---------- */
+
+h2{
+text-align:center;
+margin-bottom:20px;
+color:#38bdf8;
+}
+
+/* ---------- LISTA ---------- */
+
+.ListaPilas{
+list-style:none;
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:15px;
+}
+
+/* ---------- ITEMS ---------- */
+
+.ListaPilas li{
+background:#0f172a;
+padding:15px;
+border-radius:6px;
+border-left:5px solid #38bdf8;
+font-size:16px;
+transition:0.3s;
+}
+
+.ListaPilas li:hover{
+transform:translateY(-4px);
+background:#020617;
+}
+
+/* ---------- JUEGO ---------- */
+
+.TituloPilas{
+font-size:24px;
+color:#38bdf8;
+text-align:center;
+}
+
+/* ---------- RESPONSIVE PARA LAPTOP ---------- */
+
+@media (max-width:1200px){
+
+.InformacionPilas,
+.Conceptos,
+.AplicacionesComunes,
+.JuegoPilas{
+max-width:900px;
+}
+
+.ContenedorTitulo h1{
+font-size:36px;
+}
+
+}
+
+/* ---------- RESPONSIVE PARA LAPTOP PEQUEÑA ---------- */
+
+@media (max-width:1024px){
+
+.ListaPilas{
+grid-template-columns:1fr;
+}
+
+body{
+padding:30px;
+}
+
+}
+/* SIMULADOR STACK */
+
+.SimuladorStack{
+margin-top:30px;
+text-align:center;
+}
+
+/* CONTROLES */
+
+.ControlesStack{
+margin-bottom:20px;
+}
+
+.ControlesStack input{
+padding:10px;
+font-size:16px;
+width:120px;
+border-radius:5px;
+border:none;
+margin-right:10px;
+}
+
+.ControlesStack button{
+padding:10px 18px;
+margin:5px;
+font-size:15px;
+border:none;
+border-radius:5px;
+background:#38bdf8;
+color:white;
+cursor:pointer;
+transition:0.3s;
+}
+
+.ControlesStack button:hover{
+background:#0284c7;
+}
+
+/* PILA VISUAL */
+
+.StackVisual{
+width:200px;
+min-height:300px;
+margin:auto;
+border:3px solid #38bdf8;
+border-radius:8px;
+display:flex;
+flex-direction:column-reverse;
+align-items:center;
+padding:10px;
+background:#0f172a;
+}
+
+/* ELEMENTOS */
+
+.elementoStack{
+width:140px;
+padding:10px;
+margin:6px 0;
+background:#22c55e;
+color:white;
+font-weight:bold;
+border-radius:4px;
+animation:aparecer 0.3s ease;
+}
+
+/* ANIMACION */
+
+@keyframes aparecer{
+
+from{
+transform:scale(0.8);
+opacity:0;
+}
+
+to{
+transform:scale(1);
+opacity:1;
+}
+
+}
+
+
+/*DISEÑO DE PAGINA DE QUEUE*/
+
+/* RESET */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:"Segoe UI", Arial, sans-serif;
+}
+
+.simuladorStack{
+
+width:80%;
+margin:40px auto;
+padding:25px;
+background:#f5f5f5;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+
+}
+
+.panelStack{
+
+display:flex;
+gap:10px;
+margin-top:15px;
+flex-wrap:wrap;
+
+}
+
+.panelStack input{
+
+padding:10px;
+border-radius:6px;
+border:1px solid #ccc;
+
+}
+
+.panelStack button{
+
+padding:10px 15px;
+border:none;
+background:#673ab7;
+color:white;
+border-radius:6px;
+cursor:pointer;
+transition:0.3s;
+
+}
+
+.panelStack button:hover{
+
+background:#512da8;
+
+}
+
+.visualStack{
+
+display:flex;
+flex-direction:column;
+align-items:center;
+gap:10px;
+margin-top:25px;
+
+}
+
+.stackNode{
+
+width:80px;
+height:50px;
+background:#4CAF50;
+color:white;
+display:flex;
+align-items:center;
+justify-content:center;
+border-radius:8px;
+font-weight:bold;
+animation:appear 0.3s;
+
+}
+
+.topNode{
+
+background:#ff5722;
+
+}
+
+@keyframes appear{
+
+from{
+
+transform:translateY(-20px);
+opacity:0;
+
+}
+
+to{
+
+transform:translateY(0);
+opacity:1;
+
+}
+
+}
+
+/* BODY */
+
+body{
+
+background:linear-gradient(135deg,#020617,#0f172a);
+color:#e2e8f0;
+padding:50px;
+
+}
+
+/* TITULO */
+
+.ContenedorTituloColas{
+
+text-align:center;
+margin-bottom:40px;
+
+}
+
+.ContenedorTituloColas h1{
+
+font-size:44px;
+color:#06b6d4;
+letter-spacing:2px;
+
+}
+
+/* INFORMACION */
+
+.InformacionColas{
+
+max-width:1000px;
+margin:auto;
+margin-bottom:35px;
+
+background:#111827;
+
+padding:35px;
+
+border-radius:10px;
+
+box-shadow:0 10px 25px rgba(0,0,0,0.6);
+
+}
+
+.InformacionColas p{
+
+font-size:18px;
+line-height:1.8;
+text-align:center;
+
+}
+
+/* SECCIONES */
+
+.ConceptosColas,
+.AplicacionesComunesColas{
+
+max-width:1000px;
+margin:auto;
+margin-bottom:30px;
+
+background:#111827;
+
+padding:35px;
+
+border-radius:10px;
+
+box-shadow:0 10px 25px rgba(0,0,0,0.6);
+
+}
+
+/* TITULOS */
+
+.ConceptosColas h2,
+.AplicacionesComunesColas h2{
+
+text-align:center;
+margin-bottom:20px;
+color:#22d3ee;
+
+}
+
+/* LISTAS */
+
+.ListaColas,
+.ListasColas{
+
+list-style:none;
+
+}
+
+/* ITEMS */
+
+.ListaColas li,
+.ListasColas li{
+
+background:#1f2937;
+
+padding:15px;
+
+margin:12px 0;
+
+border-radius:6px;
+
+border-left:5px solid #06b6d4;
+
+transition:0.3s;
+
+font-size:16px;
+
+}
+
+/* SUBLISTA */
+
+.ConceptosClaves{
+
+list-style:none;
+margin-top:10px;
+
+}
+
+.ConceptosClaves li{
+
+background:#020617;
+
+border-left:4px solid #38bdf8;
+
+margin-top:8px;
+
+}
+
+/* HOVER */
+
+.ListaColas li:hover,
+.ListasColas li:hover{
+
+transform:translateX(8px);
+
+background:#374151;
+
+}
+
+/* SECCION JUEGO */
+
+.JuegoColas{
+
+max-width:1000px;
+
+margin:auto;
+
+margin-top:40px;
+
+background:#111827;
+
+padding:40px;
+
+border-radius:10px;
+
+box-shadow:0 10px 25px rgba(0,0,0,0.6);
+
+text-align:center;
+
+}
+
+/* TEXTO */
+
+.JuegoColas h2{
+
+color:#22d3ee;
+
+}
+
+.simuladorCola{
+
+width:80%;
+margin:40px auto;
+padding:25px;
+background:#f5f5f5;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+
+}
+
+.panelCola{
+
+display:flex;
+gap:10px;
+margin-top:15px;
+flex-wrap:wrap;
+
+}
+
+.panelCola input{
+
+padding:10px;
+border-radius:6px;
+border:1px solid #ccc;
+
+}
+
+.panelCola button{
+
+padding:10px 15px;
+border:none;
+background:#2196F3;
+color:white;
+border-radius:6px;
+cursor:pointer;
+transition:0.3s;
+
+}
+
+.panelCola button:hover{
+
+background:#0b7dda;
+
+}
+
+.visualQueue{
+
+display:flex;
+gap:12px;
+margin-top:30px;
+flex-wrap:wrap;
+
+}
+
+.queueNode{
+
+width:60px;
+height:60px;
+background:#4CAF50;
+color:white;
+display:flex;
+align-items:center;
+justify-content:center;
+font-weight:bold;
+border-radius:8px;
+animation:appear 0.3s;
+
+}
+
+.frontNode{
+
+background:#ff5722;
+
+}
+
+@keyframes appear{
+
+from{
+
+transform:scale(0);
+opacity:0;
+
+}
+
+to{
+
+transform:scale(1);
+opacity:1;
+
+}
+
+}
+
+/*DISEÑO PAGINA DE ÁRBOLES*/
+
+/* RESET */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:"Segoe UI", Arial, sans-serif;
+}
+
+/* BODY */
+
+body{
+
+background:linear-gradient(135deg,#0f172a,#1e293b);
+color:#e2e8f0;
+padding:50px;
+
+}
+
+/* CONTENEDOR PRINCIPAL */
+
+.ContenedorinformacionArboles{
+
+max-width:1100px;
+margin:auto;
+margin-bottom:40px;
+
+background:#111827;
+
+padding:40px;
+
+border-radius:12px;
+
+box-shadow:
+0 15px 35px rgba(0,0,0,0.6);
+
+text-align:center;
+
+}
+
+/* TITULO */
+
+.TituloArboles{
+
+font-size:42px;
+color:#818cf8;
+margin-bottom:20px;
+letter-spacing:1px;
+
+}
+
+/* TEXTO */
+
+.InformacionArboles{
+
+font-size:18px;
+line-height:1.9;
+color:#cbd5f5;
+
+}
+
+/* SECCIONES */
+
+.ConceptosArboles,
+.TiposDeArboles,
+.Aplicacionarboles,
+.JuegoArboles{
+
+max-width:1100px;
+margin:auto;
+margin-bottom:30px;
+
+background:#111827;
+
+padding:35px;
+
+border-radius:12px;
+
+box-shadow:
+0 10px 25px rgba(0,0,0,0.6);
+
+}
+
+/* TITULOS */
+
+.ConceptosArboles h2,
+.Aplicacionarboles h2,
+.JuegoArboles h2{
+
+text-align:center;
+margin-bottom:20px;
+color:#818cf8;
+
+}
+
+/* LISTAS */
+
+.ListaArboles,
+.TiposDeArboles ul{
+
+list-style:none;
+
+}
+
+/* ITEMS */
+
+.ListaArboles li,
+.TiposDeArboles li{
+
+background:#1f2937;
+
+padding:15px;
+
+margin:12px 0;
+
+border-radius:8px;
+
+border-left:5px solid #38bdf8;
+
+font-size:16px;
+
+transition:all 0.3s ease;
+
+}
+
+/* HOVER */
+
+.ListaArboles li:hover,
+.TiposDeArboles li:hover{
+
+background:#374151;
+
+transform:translateX(10px);
+
+}
+
+/* TEXTO APLICACION */
+
+.Aplicacionarboles p{
+
+text-align:center;
+font-size:17px;
+line-height:1.8;
+
+}
+
+/* SECCION JUEGO */
+
+.JuegoArboles{
+
+text-align:center;
+
+}
+
+/* EFECTO TARJETA */
+
+.ConceptosArboles:hover,
+.TiposDeArboles:hover,
+.Aplicacionarboles:hover,
+.JuegoArboles:hover{
+
+transform:scale(1.01);
+transition:0.3s;
+
+}         
+
+
+.simuladorArbol{
+
+width:80%;
+margin:40px auto;
+padding:25px;
+background:#f5f5f5;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+
+}
+
+.panelArbol{
+
+display:flex;
+gap:10px;
+flex-wrap:wrap;
+margin-top:15px;
+
+}
+
+.panelArbol input{
+
+padding:10px;
+border-radius:6px;
+border:1px solid #ccc;
+
+}
+
+.panelArbol button{
+
+padding:10px 15px;
+border:none;
+background:#009688;
+color:white;
+border-radius:6px;
+cursor:pointer;
+transition:0.3s;
+
+}
+
+.panelArbol button:hover{
+
+background:#00796B;
+
+}
+
+.visualTree{
+
+margin-top:30px;
+font-family:monospace;
+
+}
+
+.treeNode{
+
+background:#4CAF50;
+color:white;
+padding:8px 15px;
+border-radius:6px;
+margin:5px 0;
+display:inline-block;
+
+}
+
+/*DISEÑO PAGINA DE GRAFOS*/
+                                                                                               
+/* RESET GENERAL */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:"Segoe UI", Arial, sans-serif;
+}
+
+/* BODY */
+
+body{
+
+background:linear-gradient(135deg,#0a0f1c,#111827);
+color:#e5e7eb;
+padding:50px;
+
+}
+
+/* CONTENEDOR PRINCIPAL */
+
+.ContenedorinformacionGrafos{
+
+max-width:1100px;
+margin:auto;
+margin-bottom:40px;
+
+background:#0f172a;
+
+padding:40px;
+
+border-radius:14px;
+
+box-shadow:
+0 20px 40px rgba(0,0,0,0.7);
+
+text-align:center;
+
+}
+
+/* TITULOS PRINCIPALES */
+
+.ContenedorinformacionGrafos h2{
+
+font-size:40px;
+color:#38bdf8;
+margin-bottom:20px;
+
+}
+
+/* TEXTO */
+
+.ContenedorinformacionGrafos p{
+
+font-size:18px;
+line-height:1.9;
+color:#cbd5f5;
+
+}
+
+/* SECCIONES */
+
+.Componentes,
+.TiposDeGrafos,
+.AplicacionesGrafos,
+.JuegoGrafos{
+
+max-width:1100px;
+margin:auto;
+margin-bottom:30px;
+
+background:#0f172a;
+
+padding:35px;
+
+border-radius:14px;
+
+box-shadow:
+0 15px 30px rgba(0,0,0,0.6);
+
+}
+
+/* TITULOS */
+
+.Componentes h2,
+.TiposDeGrafos h2,
+.AplicacionesGrafos h2,
+.JuegoGrafos h2{
+
+text-align:center;
+margin-bottom:20px;
+color:#38bdf8;
+
+}
+
+/* LISTAS */
+
+.ComponentesGrafos,
+.GrafosTipo,
+.UsoGrafos{
+
+list-style:none;
+
+}
+
+/* ITEMS DE LISTA */
+
+.ComponentesGrafos li,
+.GrafosTipo li,
+.UsoGrafos li{
+
+background:#1f2937;
+
+padding:15px;
+
+margin:12px 0;
+
+border-radius:8px;
+
+border-left:5px solid #f97316;
+
+font-size:16px;
+
+transition:all 0.3s ease;
+
+}
+
+/* HOVER EN LISTA */
+
+.ComponentesGrafos li:hover,
+.GrafosTipo li:hover,
+.UsoGrafos li:hover{
+
+background:#374151;
+
+transform:translateX(10px);
+
+}
+
+/* SECCION JUEGO */
+
+.JuegoGrafos{
+
+text-align:center;
+
+}
+
+/* HOVER TARJETAS */
+
+.Componentes:hover,
+.TiposDeGrafos:hover,
+.AplicacionesGrafos:hover,
+.JuegoGrafos:hover{
+
+transform:scale(1.02);
+transition:0.3s;
+
+}
+.SimuladorGrafos{
+margin-top:40px;
+}
+
+.area-grafo{
+display:flex;
+gap:20px;
+flex-wrap:wrap;
+margin-top:20px;
+}
+
+.nodo{
+width:60px;
+height:60px;
+border-radius:50%;
+background:#2196F3;
+color:white;
+display:flex;
+align-items:center;
+justify-content:center;
+font-weight:bold;
+}
+
+.visitado{
+background:orange;
+}
+
+#puntosJuego{
+position:fixed;
+top:20px;
+right:20px;
+background:black;
+color:white;
+padding:10px;
+border-radius:10px;
+}
+}

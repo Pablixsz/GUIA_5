@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QUEUE</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <div class="ContenedorTituloColas">
+        <h1>Colas o Queue</h1>
+    </div>
+
+    <div class="InformacionColas">
+        <p>
+            Una cola en programación es una estructura de datos lineal que sigue el principio FIFO (First-In, First-Out: primero en entrar, primero en salir). Los elementos se añaden por el "final" (enqueue) y se eliminan por el "frente" (dequeue), lo que garantiza que el elemento que lleva más tiempo en la cola sea el primero en salir.
+        </p>
+    </div>
+
+    <div class="ConceptosColas">
+
+        <h2>Conceptos Claves</h2>
+
+        <ul class="ListaColas">
+
+            <li>FIFO (First-In, First-Out): El primer elemento que llega es el primero en salir.</li>
+
+            <li>Operaciones Principales:
+
+                <ul class="ConceptosClaves">
+
+                    <li>Enqueue: Añade un elemento al final de la cola.</li>
+
+                    <li>Dequeue: Elimina el elemento del frente.</li>
+
+                    <li>Front / Peek: Muestra el primer elemento sin eliminarlo.</li>
+
+                </ul>
+
+            </li>
+
+            <li>Implementación: Puede hacerse con arrays o listas enlazadas.</li>
+
+        </ul>
+
+    </div>
+
+    <div class="AplicacionesComunesColas">
+
+        <h2>Las aplicaciones comunes son las siguientes:</h2>
+
+        <ul class="ListasColas">
+
+            <li>Cola simple</li>
+
+            <li>Cola circular</li>
+
+            <li>Cola de prioridad</li>
+
+        </ul>
+
+    </div>
+
+    <div class="JuegoColas">
+        <h2>Con el siguiente Juego vas a entender mejor este tema</h2>
+    </div>
+
+    <!-- SIMULADOR DE COLAS -->
+
+    <div class="simuladorCola">
+
+        <h2>Simulador de Queue (FIFO)</h2>
+
+        <div class="panelCola">
+
+            <input type="number" id="queueInput" placeholder="Valor">
+
+            <button onclick="enqueue()">Enqueue</button>
+
+            <button onclick="dequeue()">Dequeue</button>
+
+            <button onclick="peek()">Peek</button>
+
+            <button onclick="clearQueue()">Limpiar</button>
+
+        </div>
+
+        <div class="infoCola">
+
+            <span id="queueSize">Elementos: 0</span>
+
+        </div>
+
+        <div class="visualQueue" id="queueContainer"></div>
+
+    </div>
+
+
+<script src="main.js"></script>
+
+</body>
+</html>

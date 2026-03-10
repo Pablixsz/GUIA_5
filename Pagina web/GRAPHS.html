@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grafos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <!-- INFORMACIÓN SOBRE GRAFOS -->
+    <div class="ContenedorinformacionGrafos">
+        <h2>¿Qué son los Grafos en programación?</h2>
+        <p>Los grafos son estructuras de datos no lineales compuestas por nodos (vértices) conectados por enlaces (aristas), fundamentales en programación para modelar relaciones complejas como redes sociales, mapas y rutas. Se implementan comúnmente mediante listas de adyacencia o matrices de adyacencia para resolver problemas de conectividad y caminos más cortos.</p>
+    </div>
+
+    <!-- COMPONENTES -->
+    <div class="Componentes">
+        <h2>Los grafos estan compuestos de la siguiente forma:</h2>
+        <ul class="ComponentesGrafos">
+            <li>Vértices/Nodos(V):Entidades individuales o puntos de datos.</li>
+            <li>Aristas/Arcos (A):Conexiones que relacionan los nodos.</li>
+        </ul>
+    </div>
+
+    <!-- TIPOS -->
+    <div class="TiposDeGrafos">
+        <h2>Existen los siguientes tipos de grafos:</h2>
+        <ul class="GrafosTipo">
+            <li>Dirigidos: Las conexiones tienen una dirección específica (A -> B)</li>
+            <li>No Dirigidos: Las conexiones son bidireccionales, sin orden.</li>
+            <li>Ponderados: Las aristas tienen un peso o valor (costo, distancia)</li>
+            <li>Cíclicos/Acíclicos: Contienen o no ciclos (caminos cerrados).</li>
+        </ul>
+    </div>
+
+    <!-- APLICACIONES -->
+    <div class="AplicacionesGrafos">
+        <h2>Los grafos se aplican de las siguientes formas:</h2>
+        <ul class="UsoGrafos">
+            <li>Algoritmos de Búsqueda: BFS y DFS para recorrer grafos.</li>
+            <li>Caminos Más Cortos: Algoritmo de Dijkstra o Bellman-Ford.</li>
+            <li>Uso Real: Redes sociales, GPS, bases de datos y redes de computadoras.</li>
+        </ul>
+    </div>
+
+    <!-- INTRODUCCIÓN AL JUEGO -->
+    <div class="JuegoGrafos">
+        <h2>Juego de Grafos</h2>
+        <p>Con el siguiente juego vas a comprender mejor el tema de Grafos</p>
+    </div>
+
+    <!-- SIMULADOR DE GRAFOS -->
+    <div class="SimuladorGrafos">
+
+        <h2>Simulador Interactivo de Grafos</h2>
+
+        <div class="panel-control">
+
+            <input type="text" id="nodeInput" placeholder="Nombre del nodo">
+
+            <button onclick="crearNodo()">Crear Nodo</button>
+            <button onclick="conectarNodos()">Conectar Nodos</button>
+            <button onclick="recorridoBFS()">Recorrido BFS</button>
+            <button onclick="reiniciarGrafo()">Reiniciar</button>
+            <button onclick="modoReto()">Modo Reto</button>
+
+        </div>
+
+        <div class="info">
+            <span id="contadorNodos">Nodos: 0</span>
+        </div>
+
+        <div id="areaGrafo" class="area-grafo"></div>
+
+        <div id="mensajeJuego"></div>
+
+        <div id="puntosJuego">Puntos: 0</div>
+
+    </div>
+
+<script src="main.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arboles</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+    
+    <div class="ContenedorinformacionArboles">
+
+        <h2 class="TituloArboles">Árboles</h2>
+
+        <p class="InformacionArboles">
+        Los árboles en programación son estructuras de datos jerárquicas y no lineales, compuestas por nodos conectados por ramas, que imitan una jerarquía similar a un árbol biológico o familiar. Organizan la información con un nodo raíz principal y subárboles descendientes.
+        </p>
+
+    </div>
+
+
+
+    <div class="ConceptosArboles">
+
+        <h2>Conceptos claves de los Árboles</h2>
+
+        <ul class="ListaArboles">
+
+            <li>Nodo: Unidad básica que almacena información.</li>
+
+            <li>Raíz (Root): Nodo superior del árbol.</li>
+
+            <li>Nodo Padre e Hijo: Relación entre nodos conectados.</li>
+
+            <li>Hojas (Leaf): Nodos que no tienen hijos.</li>
+
+            <li>Subárbol: Nodo con todos sus descendientes.</li>
+
+        </ul>
+
+    </div>
+
+
+
+    <div class="TiposDeArboles">
+
+        <h2>Tipos de Árboles</h2>
+
+        <ul>
+
+            <li>Árbol Binario</li>
+
+            <li>Árbol Binario de Búsqueda (BST)</li>
+
+            <li>Árboles Balanceados (AVL)</li>
+
+        </ul>
+
+    </div>
+
+
+
+    <div class="Aplicacionarboles">
+
+        <h2>Usos principales de los árboles</h2>
+
+        <p>
+        Se utilizan en sistemas de archivos, estructura DOM de HTML, motores de búsqueda, bases de datos y algoritmos de inteligencia artificial.
+        </p>
+
+    </div>
+
+
+
+    <div class="JuegoArboles">
+
+        <h2>Juego árboles</h2>
+
+        <p>Con el siguiente simulador podrás comprender mejor cómo funciona un árbol binario.</p>
+
+    </div>
+
+
+
+    <!-- SIMULADOR DE ÁRBOL -->
+
+    <div class="simuladorArbol">
+
+        <h2>Simulador Árbol Binario</h2>
+
+        <div class="panelArbol">
+
+            <input type="number" id="treeInput" placeholder="Valor">
+
+            <button onclick="insertNode()">Insertar</button>
+
+            <button onclick="inOrder()">InOrder</button>
+
+            <button onclick="preOrder()">PreOrder</button>
+
+            <button onclick="postOrder()">PostOrder</button>
+
+            <button onclick="clearTree()">Limpiar</button>
+
+        </div>
+
+        <div class="infoArbol">
+
+            <span id="treeInfo">Árbol vacío</span>
+
+        </div>
+
+        <div id="treeContainer" class="visualTree"></div>
+
+    </div>
+
+
+
+<script src="main.js"></script>
+
+</body>
+</html>

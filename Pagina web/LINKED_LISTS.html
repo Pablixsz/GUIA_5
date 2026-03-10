@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Linked Lists</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="contenedorLinked">
+
+    <h2 class="Linkedtitulo">¿Qué es una Linked List?</h2>
+
+    <p class="InformacionLinked">
+        Una lista enlazada es una estructura de datos compuesta por nodos, donde cada nodo contiene un valor y una referencia al siguiente nodo en la secuencia. El primer nodo se denomina cabeza (head) y el último cola (tail).
+    </p>
+
+    <div class="ContenedorOperaciones">
+
+        <h3 class="tituloDatod">
+            Operaciones que puedes hacer con este tipo de estructura de datos
+        </h3>
+
+        <p>Operaciones comunes:</p>
+
+        <ul class="OperacionesComunes">
+            <li>Inserción: Agregar un nodo en cualquier posición de la lista.</li>
+            <li>Eliminación: Quitar un nodo ajustando los enlaces.</li>
+            <li>Búsqueda: Recorrer la lista para encontrar un elemento.</li>
+            <li>Acceso: Obtener un elemento en una posición específica.</li>
+        </ul>
+
+        <div class="ContenedorEjemmploLinked">
+
+            <h2 class="TituloEjemplo">Ejemplo de Linked Lists</h2>
+
+            <p class="EjemploLinkedPython">
+                Python no tiene una implementación nativa de listas enlazadas, pero se pueden implementar manualmente.
+            </p>
+
+        <div class="ContenedorEjemplo">
+
+<pre><code>
+class Nodo:
+    def __init__(self, dato):
+        self.dato = dato
+        self.anterior = None
+        self.siguiente = None
+</code></pre>
+
+        </div>
+        </div>
+    </div>
+</div>
+
+<!-- SECCIÓN DEL JUEGO -->
+
+<div class="JuegoLinkedLists">
+    <h2>Con el siguiente juego vas a comprender mejor como funciona una Linked List</h2>
+</div>
+
+<div class="simulador">
+
+    <h2>Simulador de Linked List</h2>
+
+    <div class="panel-control">
+
+        <input type="number" id="listInput" placeholder="Valor">
+
+        <button onclick="listInsert()">Insertar nodo</button>
+        <button onclick="listDelete()">Eliminar nodo</button>
+        <button onclick="listSearch()">Buscar nodo</button>
+        <button onclick="listTraverse()">Recorrer lista</button>
+        <button onclick="startChallenge()">Modo reto</button>
+        <button onclick="listClear()">Limpiar</button>
+
+    </div>
+
+    <div class="info">
+        <span id="listSize">Nodos: 0</span>
+    </div>
+
+    <div id="listContainer" class="visual-list"></div>
+
+    <div id="gameMessage"></div>
+
+    <div id="scoreBoard">Puntos: 0</div>
+
+</div>
+
+<script src="main.js"></script>
+
+</body>
+</html>

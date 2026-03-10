@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Arrays</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+    <!-- INFORMACIÓN SOBRE ARRAYS -->
+
+    <div class="Contenedor_Informacion">
+
+        <h2 class="tituloArrays">
+            ¿Qué es un Array?
+        </h2>
+
+        <p class="Informacion">
+
+            Un array es una estructura de datos que permite almacenar una colección de elementos del mismo tipo
+            en posiciones contiguas de memoria.
+
+            Cada elemento dentro del array tiene un índice único que permite acceder a él de manera directa
+            y eficiente.
+
+            Los índices generalmente comienzan en 0, lo que significa que el primer elemento tiene índice 0,
+            el segundo índice 1 y así sucesivamente.
+
+            Los arrays son ideales para manejar un número fijo de elementos.
+
+        </p>
+
+
+
+        <!-- EJEMPLOS -->
+
+        <div class="Ejemplo">
+
+            <h2 class="ejemplosArrays">
+                Ejemplo de una declaración de ARRAYS
+            </h2>
+
+            <p class="texto">
+                La sintaxis para declarar un array varía según el lenguaje de programación.
+            </p>
+
+            <ul class="EjemplosEnCadaLenguaje">
+
+                <li>
+                    <strong>Python</strong>
+                    <br>
+                    numeros = [1,2,3,4,5]
+                </li>
+
+                <li>
+                    <strong>JavaScript</strong>
+                    <br>
+                    let numeros = [1,2,3,4,5];
+                </li>
+
+                <li>
+                    <strong>C#</strong>
+                    <br>
+                    int[] numeros = new int[5];
+                </li>
+
+                <li>
+                    <strong>C++</strong>
+                    <br>
+                    int numeros[5];
+                </li>
+
+            </ul>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- SECCIÓN DEL JUEGO -->
+
+    <div class="Juego">
+
+        <h2>
+            Con el siguiente juego vas a comprender mejor cómo funciona un array
+        </h2>
+
+    </div>
+
+
+
+    <!-- SIMULADOR DE ARRAYS -->
+
+    <div class="simulador">
+
+        <h2>Simulador de Arrays</h2>
+
+
+
+        <div class="panel-control">
+
+            <input type="number" id="arrayInput" placeholder="Valor">
+
+            <button onclick="arrayInsert()">Insertar</button>
+
+            <button onclick="arrayRemove()">Eliminar último</button>
+
+            <button onclick="arraySearch()">Buscar</button>
+
+            <button onclick="arrayClear()">Limpiar</button>
+
+            <button onclick="startChallenge()">Modo Reto</button>
+
+        </div>
+
+
+
+        <div class="info">
+
+            <span id="arraySize">Tamaño: 0</span>
+
+        </div>
+
+
+
+        <div id="arrayContainer" class="visual-array"></div>
+
+
+
+        <div id="gameMessage"></div>
+
+        <div id="scoreBoard">
+            Puntos: 0
+        </div>
+
+    </div>
+
+
+
+<script src="main.js"></script>
+
+</body>
+</html>

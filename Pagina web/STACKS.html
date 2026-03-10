@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>STACKS</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+    <div class="ContenedorTitulo">
+
+        <h1>Pilas o Stacks</h1>
+
+    </div>
+
+
+
+    <div class="InformacionPilas">
+
+        <p>
+            Una pila (stack) en programación es una estructura de datos lineal que sigue el principio
+            LIFO (Last In, First Out), lo que significa que el último elemento en entrar es el primero
+            en salir. Se asemeja a una pila de platos, donde solo puedes añadir o quitar elementos
+            desde el tope.
+        </p>
+
+    </div>
+
+
+
+    <div class="Conceptos">
+
+        <h2>Conceptos claves de las pilas</h2>
+
+        <ul class="ListaPilas">
+
+            <li>LIFO: Último en entrar, primero en salir.</li>
+
+            <li>Tope (Top): Extremo donde se realizan las operaciones.</li>
+
+            <li>Push: Operación para añadir un elemento a la cima.</li>
+
+            <li>Pop: Operación para eliminar el elemento de la cima.</li>
+
+            <li>Peek / Top: Operación para ver el elemento superior sin eliminarlo.</li>
+
+        </ul>
+
+    </div>
+
+
+
+    <div class="AplicacionesComunes">
+
+        <h2>Aplicaciones más comunes de las pilas en informática</h2>
+
+        <ul class="ListaPilas">
+
+            <li>Historial del navegador: botón "atrás".</li>
+
+            <li>Función deshacer (Undo) en editores de texto o diseño.</li>
+
+            <li>Recursividad en programación.</li>
+
+            <li>Evaluación de expresiones matemáticas.</li>
+
+        </ul>
+
+    </div>
+
+
+
+    <div class="JuegoPilas">
+
+        <h2 class="TituloPilas">
+
+            Con el siguiente juego vas a comprender mejor este tema
+
+        </h2>
+
+    </div>
+
+
+
+    <!-- SIMULADOR DE PILAS -->
+
+    <div class="simuladorStack">
+
+        <h2>Simulador de Stacks</h2>
+
+        <div class="panel-control">
+
+            <input type="number" id="stackInput" placeholder="Valor">
+
+            <button onclick="stackPush()">Push</button>
+
+            <button onclick="stackPop()">Pop</button>
+
+            <button onclick="stackPeek()">Peek</button>
+
+            <button onclick="stackClear()">Clear</button>
+
+        </div>
+
+
+        <div class="info">
+
+            <span id="stackSize">Tamaño: 0</span>
+
+        </div>
+
+
+        <div id="stackContainer" class="visual-stack"></div>
+
+    </div>
+
+
+
+<script src="main.js"></script>
+
+</body>
+
+</html>
